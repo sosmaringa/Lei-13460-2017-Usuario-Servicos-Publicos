@@ -2,6 +2,8 @@
 
 Lei nº 13.460, de 26 de junho de 2017 (Dispõe sobre participação, proteção e defesa dos direitos do usuário dos serviços públicos da administração pública) — texto compilado, em áudio, em português, lida do início ao fim.
 
+Áudio produzido em 12 de dezembro de 2026.
+
 **Ouça online:** https://sosmaringa.github.io/Lei-13460-2017-Usuario-Servicos-Publicos/
 
 ## O áudio
